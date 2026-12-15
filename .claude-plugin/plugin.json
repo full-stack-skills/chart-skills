@@ -10,7 +10,7 @@
   "repository": "https://github.com/full-stack-skills/chart-skills",
   "source": "./",
   "skills": [
-    "./skills/lime-echart",
-    "./skills/ucharts"
+    "./skills/chart-lime-echart",
+    "./skills/chart-ucharts"
   ]
 }

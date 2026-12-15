@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lime Echart"
+  short_description: "Lime ECharts including chart creation, configuration, data…"
+  default_prompt: "Use $chart-lime-echart to help with my current task: Provides comprehensive guidance for Lime ECharts including chart creation, configuration, data visualization, and interactive charts."

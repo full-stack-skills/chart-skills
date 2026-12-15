@@ -8,8 +8,8 @@ Licensed under Apache 2.0.
 
 | Skill | Library | Platform |
 |-------|---------|----------|
-| `lime-echart` | ECharts wrapper for UniApp/UniAppX | H5, mini-programs, App |
-| `ucharts` | uCharts (`@qiun/ucharts`) | uni-app, WeChat Mini Program, H5, APP |
+| `chart-lime-echart` | ECharts wrapper for UniApp/UniAppX | H5, mini-programs, App |
+| `chart-ucharts` | uCharts (`@qiun/ucharts`) | uni-app, WeChat Mini Program, H5, APP |
 
 ## Directory Structure
 
@@ -17,13 +17,13 @@ Licensed under Apache 2.0.
 chart-skills/
 ├── .claude-plugin/plugin.json    # Plugin manifest (name, version, skill paths)
 ├── skills/
-│   ├── lime-echart/
+│   ├── chart-lime-echart/
 │   │   ├── SKILL.md              # Skill definition (YAML frontmatter + body)
 │   │   ├── api/                  # Component, methods, events, options API docs
 │   │   ├── examples/             # getting-started/, charts/, advanced/
 │   │   ├── templates/            # basic-chart, advanced-chart, chart-with-data
 │   │   └── LICENSE.txt
-│   └── ucharts/
+│   └── chart-ucharts/
 │       ├── SKILL.md              # Skill definition (YAML frontmatter + body)
 │       ├── api/                  # chart-api, options-api, data-api, events-api, methods-api
 │       ├── examples/             # guide/, charts/, features/

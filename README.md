@@ -42,8 +42,8 @@ npx skills add full-stack-skills/chart-skills --skill <skill-name>
 
 | Skill | Description |
 |-------|-------------|
-| `lime-echart` | Provides comprehensive guidance for Lime ECharts including chart creation, configuration, data visualization, and int... |
-| `ucharts` | Provides comprehensive guidance for uCharts chart library including chart types, data formats, chart configuration, a... |
+| `chart-lime-echart` | Provides comprehensive guidance for Lime ECharts including chart creation, configuration, data visualization, and int... |
+| `chart-ucharts` | Provides comprehensive guidance for uCharts chart library including chart types, data formats, chart configuration, a... |
 
 ## 🤖 Supported Agents
 

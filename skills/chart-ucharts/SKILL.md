@@ -1,5 +1,5 @@
 ---
-name: ucharts
+name: chart-ucharts
 description: Provides comprehensive guidance for uCharts chart library including chart types, data formats, chart configuration, and platform support. Use when the user asks about uCharts, needs to create charts, configure chart options, or work with uCharts in applications.
 license: Apache-2.0
 ---

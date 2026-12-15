@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ucharts"
+  short_description: "uCharts chart library including chart types, data formats…"
+  default_prompt: "Use $chart-ucharts to help with my current task: Provides comprehensive guidance for uCharts chart library including chart types, data formats, chart configuration, and platform support."
